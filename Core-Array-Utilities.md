@@ -108,4 +108,16 @@ new_arr_2: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 new_arr_3: []
 ```
 
-###
+### Sort by Ascending Order
+`sort(arr)` - Sorts the array in ascending order.
+
+Example:
+```
+my_arr = [9, 3, 2, 1, 0, 6, 5, 7, 4, 8]
+my_arr = sort(my_arr)
+print(my_arr)
+```
+Output:
+```
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+```
