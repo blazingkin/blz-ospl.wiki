@@ -71,4 +71,41 @@ Output:
 [3, 2, 1, 0]
 ```
 
+### Shuffle Array Contents
+`shuffle(arr)` - Shuffles the contents of the array.
+
+Example:
+```
+my_arr = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+my_arr = shuffle(my_arr)
+new_arr = shuffle(my_arr)         # will be my_arr shuffled again.
+print("my_arr: " + my_arr)
+print("new_arr: " + new_arr)
+```
+Output:
+```
+my_arr: [9, 3, 2, 1, 0, 6, 5, 7, 4, 8]
+new_arr: [1, 2, 9, 6, 8, 3, 7, 4, 0, 5]
+```
+
+### Slice
+`slice(arr, start, end)` - Returns a slice of the array indexed from `start` to, but not including, `end`.
+
+Example:
+```
+my_arr = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+new_arr_1 = slice(my_arr, 4, 8)                     # a sub-array
+new_arr_2 = slice(my_arr, 0, array_length(my_arr))  # the entire array
+new_arr_3 = slice(my_arr, 0, 0)                     # none of the array
+print("new_arr_1: " + new_arr_1)
+print("new_arr_2: " + new_arr_2)
+print("new_arr_3: " + new_arr_3)
+```
+Output:
+```
+new_arr_1: [4, 5, 6, 7]
+new_arr_2: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+new_arr_3: []
+```
+
 ###
