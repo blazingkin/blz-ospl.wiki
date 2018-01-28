@@ -57,6 +57,31 @@ Output:
 [0, 1, 2]
 ```
 
+### Remove
+`remove(index)` - Removes the element at the index from the array.
+
+Example:
+```
+my_arr = [0, 1, 2, 3, 4, 5, 6]
+print("before remove: " + arr)
+my_arr = my_arr.remove(3)
+print("after removing index 3: " + my_arr)
+my_arr = my_arr.remove(5)
+print("after removing index 5: " + my_arr)
+my_arr = my_arr.remove(0)
+print("after removing index 0: " + my_arr)
+arr2 = arr.remove(1)
+print("arr2 makes a copy of my_arr and removes index 1: " + arr2)
+```
+Output:
+```
+before remove: [0, 1, 2, 3, 4, 5, 6]
+after removing index 3: [0, 1, 2, 4, 5, 6]
+after removing index 5: [0, 1, 2, 4, 5]
+after removing index 0: [1, 2, 4, 5]
+arr2 makes a copy of my_arr and removes index 1: [1, 4, 5]
+```
+
 ### Reverse Array Order
 `reverse()` - Reverses the order of elements in the array.
 
