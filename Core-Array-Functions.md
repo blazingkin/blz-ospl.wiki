@@ -1,4 +1,4 @@
-# Core Array Utilities
+# Core Array Functions
 `blz-ospl\Packages\Core\ArrayUtil.blz`
 
 ### Array Length 
