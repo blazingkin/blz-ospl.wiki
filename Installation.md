@@ -16,9 +16,10 @@ How to install the blz language for various operating systems
 
 ## MacOS and GNU/Linux (UNIX-like)
 
+### Option 1 (installation script)
 Use the installation script available [here](http://blazingk.in/install_blz.sh). (Always read scripts you download before running them).
 
-*Or*
+### Option 2 (manual)
 
 1.) Install Java
 
