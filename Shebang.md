@@ -4,4 +4,4 @@ Include `#!/usr/bin/env blz-ospl` at the top of your blz script.
 
 Now you can directly execute the script from a shell, without including the `blz` command.
 
-I.E. `./myscript.blz` rather than `blz myscript`
+I.E. `./myscript.blz` rather than `blz myscript.blz`
