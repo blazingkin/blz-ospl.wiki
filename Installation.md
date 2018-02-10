@@ -12,7 +12,7 @@ How to install the blz language for various operating systems
 
 5.) From the command line, run
 
-> blz ExampleCode.blz
+`blz ExampleCode.blz`
 
 ## MacOS and GNU/Linux (UNIX-like)
 
@@ -27,10 +27,14 @@ Use the installation script available [here](http://blazingk.in/install_blz.sh).
 
 3.) Add the blz-ospl 'bin' folder to your path
 
-> export PATH=$PATH:"INSTALLDIRECTORY/bin"
+`echo 'export PATH=$PATH:INSTALLDIRECTORY/bin' >> ~/.bashrc`
 
 Where INSTALLDIRECTORY is the directory where you saved blz-ospl
 
-4.) From the terminal, run
+4.) Reload your bash profile
 
-> $ blz ExampleCode.blz
+`. ~/.bashrc`
+
+5.) From the terminal, run
+
+`blz ExampleCode.blz`
