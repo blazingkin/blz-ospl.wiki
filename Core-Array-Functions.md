@@ -57,6 +57,21 @@ Output:
 [0, 1, 2]
 ```
 
+### Each
+`each(method)` - Calls method on each element in the array.
+
+Example:
+```
+my_arr = ["apple", "peach", "cherry"]
+my_arr.each(print)
+```
+Output:
+```
+apple
+peach
+cherry
+```
+
 ### Remove
 `remove(index)` - Removes the element at the index from the array.
 
