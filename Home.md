@@ -1,5 +1,7 @@
 Welcome to the blz-ospl wiki!
 
+[Learn how to install the language](https://github.com/blazingkin/blz-ospl/wiki/Installation).
+
 References
 =========
 
