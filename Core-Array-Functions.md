@@ -198,6 +198,19 @@ Output:
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
 
+### To String
+`to_string()` - Return the array as a string.
+
+Example:
+```
+my_arr = [1, 2, 3, 4]
+print(my_arr.to_string())
+```
+Output:
+```
+[1, 2, 3, 4]    # this is equivalent to the string "[1, 2, 3, 4]"
+```
+
 ### Unique
 `unique()` - Returns a copy of the array with duplicate elements removed.
 
