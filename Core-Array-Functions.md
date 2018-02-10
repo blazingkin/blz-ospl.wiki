@@ -58,7 +58,7 @@ Output:
 ```
 
 ### Each
-`each(method)` - Calls method on each element in the array.
+`each(method)` - Takes a method and performs it on each element in the array.
 
 Example:
 ```
@@ -70,6 +70,25 @@ Output:
 apple
 peach
 cherry
+```
+
+### Map
+`map(method)` - Calls method on each element in the array.
+
+Example:
+```
+my_arr = ["apple", "peach", "cherry"]
+my_arr.map(print)
+
+my_arr.map!(sort)
+print(my_arr)
+```
+Output:
+```
+apple
+peach
+cherry
+[aelpp, acehp, cehrry]
 ```
 
 ### Remove
