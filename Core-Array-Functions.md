@@ -72,6 +72,23 @@ peach
 cherry
 ```
 
+### Empty
+`empty?()` - Returns true if the array is empty.
+
+Example:
+```
+my_arr = []
+print(my_arr.empty?())
+
+my_arr2 = [1]
+print(my_arr2.empty?())
+```
+Output:
+```
+true
+false
+```
+
 ### Map
 `map(method)` - Calls method on each element in the array.
 
