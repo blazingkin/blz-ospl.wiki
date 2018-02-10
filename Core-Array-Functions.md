@@ -146,3 +146,22 @@ Output:
 ```
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
+
+### Unique
+`unique()` - Returns a copy of the array with duplicate elements removed.
+
+Example:
+```
+my_arr = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
+my_arr = my_arr.unique()
+print(my_arr)
+
+my_arr = [2, 9, 2, 9, 9, 6, 4, 5, 9, 4, 3, 4, 6, 1, 5, 3, 4, 7, 5, 7, 8, 3]
+my_arr = my_arr.unique()
+print(my_arr)
+```
+Output:
+```
+[1, 2, 3, 4]
+[2, 9, 6, 4, 5, 3, 1, 7, 8]
+```
