@@ -1,6 +1,12 @@
-blz has an operator called the `!` or `bang!` operator.
+blz has an operator called the _!_ or _bang!_ operator.
 
-This operator allows you to choose between passing by value or passing by reference.
+This operator allows you to choose between passing by value (default) or passing by reference (by using a `!`).
+
+You can use the _bang!_ operator by adding an `!` to the name of a function.
+e.g
+* sort => sort!
+* reverse => reverse!
+* map => map!
 
 Let's look at an example to see what this means.
 
@@ -32,4 +38,4 @@ Sorted: [1, 2, 3]
 Original: [1, 2, 3]
 ```
 
-As you can see, using the bang! operator lets the sort function modify our original array.
+As you can see, using the _bang!_ operator lets the sort function modify our original array.
