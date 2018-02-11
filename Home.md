@@ -12,6 +12,7 @@ References
 * [String](https://github.com/blazingkin/blz-ospl/wiki/Core-String-Functions)
 
 ## Topics about the language
+* [Bang! Passing arguments by value or by reference](https://github.com/blazingkin/blz-ospl/wiki/Bang!-Passing-by-Value-or-by-Reference)
 * [Basic Operators](https://github.com/blazingkin/blz-ospl/wiki/Basic-Operators)
 * [Constructors](https://github.com/blazingkin/blz-ospl/wiki/Constructors)
 * [Environment Variables](https://github.com/blazingkin/blz-ospl/wiki/Environment-Variables)
