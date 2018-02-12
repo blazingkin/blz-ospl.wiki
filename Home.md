@@ -8,6 +8,7 @@ References
 ## Standard Library
 * [Arrays](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions)
 * [Booleans](https://github.com/blazingkin/blz-ospl/wiki/Core-Boolean-Functions)
+* [Math](https://github.com/blazingkin/blz-ospl/wiki/Core-Math-Functions)
 * [Numbers](https://github.com/blazingkin/blz-ospl/wiki/Core-Numeric-Functions)
 * [String](https://github.com/blazingkin/blz-ospl/wiki/Core-String-Functions)
 
