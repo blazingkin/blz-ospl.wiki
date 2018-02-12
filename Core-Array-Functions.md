@@ -90,7 +90,7 @@ false
 ```
 
 ### Fold Left
-`fold_left(accumulator, method)` - Calls the given method with the accumulator and each element of the array as parameters.
+`fold_left(accumulator, method)` - Calls the given method with the accumulator and each element of the array as parameters, from left to right.
 
 Example:
 ```
@@ -110,6 +110,24 @@ Output:
 ```
 
 ### Fold Right
+`fold_right(accumulator, method)` - Calls the given method with the accumulator and each element of the array as parameters, from right to left.
+
+Example:
+```
+:add(a, b)     #method returns the sum of a and b
+    return a + b
+end
+
+arr = [1, 2, 3, 4, 5]
+print(arr.fold_right(0, add))
+
+print(arr.fold_right(5, add))
+```
+Output:
+```
+15
+20
+```
 
 ### Map
 `map(method)` - Calls method on each element in the array.
