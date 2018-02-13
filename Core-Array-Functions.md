@@ -90,7 +90,7 @@ false
 ```
 
 ### Fold Left
-`fold_left(accumulator, method)` - Calls the given method with the accumulator and each element of the array as parameters, from left to right.
+`fold_left(accumulator, method)` - Collapses the array using the method with the accumulator and elements as parameters, from left to right.
 
 Example:
 ```
@@ -110,7 +110,7 @@ Output:
 ```
 
 ### Fold Right
-`fold_right(accumulator, method)` - Calls the given method with the accumulator and each element of the array as parameters, from right to left.
+`fold_right(accumulator, method)` - Collapses the array using the method with the accumulator and elements as parameters, from right to left.
 
 Example:
 ```
