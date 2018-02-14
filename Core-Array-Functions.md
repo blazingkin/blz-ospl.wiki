@@ -7,7 +7,7 @@
 |[concatenate](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#concatenate)| |array|
 |[contains?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#contains)|!|element|
 |[copy](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#copy-array-contents)| ||
-|[each](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#each)| |method|
+|[each](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#each)|!|method|
 |[fold_left](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-left)|!|accumulator, method|
 |[fold_right](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-right)|!|accumulator, method|
 |[map](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#map)|!|method|
