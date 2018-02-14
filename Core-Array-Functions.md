@@ -10,7 +10,7 @@
 |[filter](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#filter)||method|
 |[fold_left](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-left)|!|accumulator, method|
 |[fold_right](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-right)|!|accumulator, method|
-|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#array-length)|!||
+|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#length)|!||
 |[map](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#map)|!|method|
 |[remove](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#remove)| |index|
 |[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)|!||
