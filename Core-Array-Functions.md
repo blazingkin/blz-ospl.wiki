@@ -108,6 +108,26 @@ true
 false
 ```
 
+### Filter
+`filter(method)` - Selects the elements of the array that produce `true` when passed to the method
+
+Example:
+```
+:is_even?(number)
+    return number % 2 == 0
+end
+
+:main
+   arr = [1,2,3,4,5,6,7]
+   print(arr.filter(is_even?))
+end
+```
+
+Output:
+```
+[2, 4, 6]
+```
+
 ### Fold Left
 `fold_left(accumulator, method)` - Collapses the array using the method with the accumulator and elements as parameters, from left to right.
 
