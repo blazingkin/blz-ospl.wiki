@@ -3,21 +3,21 @@
 
 |Function|Supports !|Arguments|
 |--------|-|---------|
-|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#array-length)|!|None|
+|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#array-length)|!||
 |[concatenate](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#concatenate)| |array|
 |[contains?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#contains)|!|element|
-|[copy](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#copy-array-contents)| |None|
+|[copy](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#copy-array-contents)| ||
 |[each](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#each)| |method|
 |[fold_left](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-left)|!|accumulator, method|
 |[fold_right](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-right)|!|accumulator, method|
 |[map](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#map)|!|method|
 |[remove](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#remove)| |index|
-|[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)|!|None|
-|[shuffle](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#shuffle-array-contents)|!|None|
+|[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)|!||
+|[shuffle](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#shuffle-array-contents)|!||
 |[slice](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#slice)| |start_index, end_index|
-|[sort](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sort-by-ascending-order)|!|None|
-|[to_string](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#to-string)| |None|
-|[unique](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#unique)| |None|
+|[sort](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sort-by-ascending-order)|!||
+|[to_string](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#to-string)| ||
+|[unique](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#unique)| ||
 
 
 ### Array Length 
