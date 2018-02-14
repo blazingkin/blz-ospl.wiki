@@ -12,6 +12,7 @@
 |[fold_right](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-right)|!|accumulator, method|
 |[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#length)|!||
 |[map](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#map)|!|method|
+|[nil?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#nil|!||
 |[remove](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#remove)| |index|
 |[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)|!||
 |[shuffle](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#shuffle-array-contents)|!||
@@ -185,6 +186,19 @@ apple
 peach
 cherry
 [aelpp, acehp, cehrry]
+```
+
+### Nil?
+`nil?()` - Is this array nil? (spoilers no)
+
+Example:
+```
+print([1].nil?())
+```
+
+Output:
+```
+false
 ```
 
 ### Remove
