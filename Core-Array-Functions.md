@@ -3,13 +3,14 @@
 
 |Function|Supports !|Arguments|
 |--------|-|---------|
-|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#array-length)|!||
 |[concatenate](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#concatenate)| |array|
 |[contains?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#contains)|!|element|
 |[copy](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#copy-array-contents)| ||
 |[each](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#each)|!|method|
+|[filter](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#filter)||method|
 |[fold_left](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-left)|!|accumulator, method|
 |[fold_right](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-right)|!|accumulator, method|
+|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#array-length)|!||
 |[map](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#map)|!|method|
 |[remove](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#remove)| |index|
 |[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)|!||
@@ -18,21 +19,6 @@
 |[sort](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sort-by-ascending-order)|!||
 |[to_string](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#to-string)| ||
 |[unique](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#unique)| ||
-
-
-### Array Length 
-`length()` - Returns the length of the array.
-
-Example:
-```
-my_arr = [0, 1, 2, 3]
-len = my_arr.length()
-print("my_arr length: " + len)
-```
-Output:
-```
-my_arr length: 4
-```
 
 ### Concatenate
 `concatenate(arr)` - Returns the resulting concatenation of two arrays.
@@ -166,6 +152,20 @@ Output:
 ```
 15
 20
+```
+
+### Length 
+`length()` - Returns the length of the array.
+
+Example:
+```
+my_arr = [0, 1, 2, 3]
+len = my_arr.length()
+print("my_arr length: " + len)
+```
+Output:
+```
+my_arr length: 4
 ```
 
 ### Map
