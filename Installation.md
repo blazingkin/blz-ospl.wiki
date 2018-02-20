@@ -16,7 +16,7 @@ You can update blz by running `blz-update`
 
 5.) From the command line, run
 
-`blz ExampleCode.blz`
+`blz -i`
 
 ## MacOS and GNU/Linux (UNIX-like)
 
@@ -41,4 +41,4 @@ Where INSTALLDIRECTORY is the directory where you saved blz-ospl
 
 5.) From the terminal, run
 
-`blz ExampleCode.blz`
+`blz -i`
