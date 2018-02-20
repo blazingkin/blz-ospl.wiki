@@ -1,5 +1,9 @@
 How to install the blz language for various operating systems
 
+## Already Installed?
+
+You can update blz by running `blz-update`
+
 ## Windows
 
 1.) Install the Java [JRE](http://www.oracle.com/technetwork/java/javase/downloads)
