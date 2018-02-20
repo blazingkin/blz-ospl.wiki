@@ -17,4 +17,5 @@ References
 * [Basic Operators](https://github.com/blazingkin/blz-ospl/wiki/Basic-Operators)
 * [Constructors](https://github.com/blazingkin/blz-ospl/wiki/Constructors)
 * [Environment Variables](https://github.com/blazingkin/blz-ospl/wiki/Environment-Variables)
+* [Interactive Mode](https://github.com/blazingkin/blz-ospl/wiki/Interactive-Mode)
 * [Shebangs](https://github.com/blazingkin/blz-ospl/wiki/Shebang)
