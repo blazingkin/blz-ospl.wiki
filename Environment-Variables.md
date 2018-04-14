@@ -67,5 +67,3 @@ For example, to get the current time you might do the following:
 `process.current.uuid` - Get the universally unique id of the currently running process (String)
 
 `process.all` - Get the count of running processes (Integer)
-
-`process.lines.return` - Get the return line number of the current process (Integer)
