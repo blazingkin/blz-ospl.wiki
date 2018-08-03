@@ -3,7 +3,7 @@ This page is current as of v2.6
 `blz-ospl\Packages\Core\StandardIO.blz`
 
 
-### print
+### Print
 
 `print(x)` - Prints a string with a new line character following
 
@@ -65,7 +65,7 @@ Output:
 Hi there
 ```
 
-### exit
+### Exit
 `exit(code)` - Exits execution of the program with the resulting code
 
 Example:
