@@ -1,5 +1,7 @@
-# Core Math Functions
-`blz-ospl\Packages\Core\MathUtil.blz`
+This page is updated as of blz v2.6
+
+# Math Functions
+`blz-ospl\Packages\Math`
 
 ### Absolute Value
 `abs(x)` - Returns the absolute value of x.
