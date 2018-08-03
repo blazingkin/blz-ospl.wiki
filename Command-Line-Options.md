@@ -9,7 +9,7 @@ This page is for blz v2.6
 
 `blz -i[mmediate]`
 
-### Manage Packages
+### List Packages
 
 `blz -p[ackage] [help | list]`
 
