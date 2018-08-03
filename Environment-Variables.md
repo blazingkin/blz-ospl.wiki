@@ -14,7 +14,7 @@ For example, to get the current time you might do the following:
 
 ### Program Arguments
 
-`{arguments}` - Arguments passed to the blz program (Array of strings)
+`arguments` - Arguments passed to the blz program (Array of strings)
 
 ### Time
 
