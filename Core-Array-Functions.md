@@ -1,25 +1,30 @@
+Updated as of blz v2.6
+
 # Core Array Functions
 `blz-ospl\Packages\Core\ArrayUtil.blz`
 
-|Function|Supports !|Arguments|
-|--------|-|---------|
-|[concatenate](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#concatenate)| |array|
-|[contains?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#contains)|!|element|
-|[copy](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#copy-array-contents)| ||
-|[each](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#each)|!|method|
-|[filter](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#filter)||method|
-|[fold_left](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-left)|!|accumulator, method|
-|[fold_right](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-right)|!|accumulator, method|
-|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#length)|!||
-|[map](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#map)|!|method|
-|[nil?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#nil)|!||
-|[remove](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#remove)| |index|
-|[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)|!||
-|[shuffle](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#shuffle-array-contents)|!||
-|[slice](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#slice)| |start_index, end_index|
-|[sort](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sort-by-ascending-order)|!||
+|Function|Arguments|
+|--------|---------|
+|[concatenate](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#concatenate)|array|
+|[contains?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#contains)|element|
+|[copy](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#copy-array-contents)||
+|[each](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#each)|method|
+|[filter](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#filter)|method|
+|[fold_left](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-left)|accumulator, method|
+|[fold_right](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#fold-right)|accumulator, method|
+|[length](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#length)||
+|[map](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#map)|method|
+|[nil?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#nil)||
+|[remove](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#remove)|index|
+|[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)||
+|[sample]()| ||
+|[show]()| ||
+|[shuffle](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#shuffle-array-contents)||
+|[slice](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#slice)|start_index, end_index|
+|[sort](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sort-by-ascending-order)||
+|[to_json]()| ||
 |[to_string](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#to-string)| ||
-|[unique](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#unique)| ||
+|[unique](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#unique)||
 
 ### Concatenate
 `concatenate(arr)` - Returns the resulting concatenation of two arrays.
@@ -240,6 +245,36 @@ Output:
 [3, 2, 1, 0]
 ```
 
+### Sample From Array
+`sample()` - Returns a random entry in the array
+
+Example:
+```
+arr = [1, 2, 3, "a", "b", "c"]
+print(arr.sample())
+print(arr.sample())
+```
+
+Sample Output:
+```
+a
+2
+```
+
+### Show
+`show()` - Returns a string representation of the string
+
+Example:
+```
+arr = [1, 2, "a", "b"]
+print(arr.show())
+```
+
+Output:
+```
+[1, 2, a, b]
+```
+
 ### Shuffle Array Contents
 `shuffle()` - Shuffles the contents of the array.
 
@@ -302,6 +337,20 @@ print(my_arr.to_string())
 Output:
 ```
 [1, 2, 3, 4]    # this is equivalent to the string "[1, 2, 3, 4]"
+```
+
+### To JSON
+`to_json()` - Returns a string that is a JSON representation of the array
+
+Example:
+```
+arr = [1, 2, "a", "b"]
+print(arr.to_json())
+```
+
+Output:
+```
+[1, 2, "a", "b"]
 ```
 
 ### Unique
