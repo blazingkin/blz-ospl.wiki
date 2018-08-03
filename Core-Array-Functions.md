@@ -17,12 +17,12 @@ Updated as of blz v2.6
 |[nil?](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#nil)||
 |[remove](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#remove)|index|
 |[reverse](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#reverse-array-order)||
-|[sample]()| ||
-|[show]()| ||
+|[sample](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sample-from-array)| ||
+|[show](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#show)| ||
 |[shuffle](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#shuffle-array-contents)||
 |[slice](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#slice)|start_index, end_index|
 |[sort](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sort-by-ascending-order)||
-|[to_json]()| ||
+|[to_json](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#to-json)| ||
 |[to_string](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#to-string)| ||
 |[unique](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#unique)||
 
