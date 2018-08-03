@@ -5,12 +5,15 @@ Welcome to the blz-ospl wiki!
 References
 =========
 
-## Standard Library
+## Core Library
+* [Core Functions](https://github.com/blazingkin/blz-ospl/wiki/Core-Functions)
 * [Arrays](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions)
 * [Booleans](https://github.com/blazingkin/blz-ospl/wiki/Core-Boolean-Functions)
 * [Math](https://github.com/blazingkin/blz-ospl/wiki/Core-Math-Functions)
 * [Numbers](https://github.com/blazingkin/blz-ospl/wiki/Core-Numeric-Functions)
 * [String](https://github.com/blazingkin/blz-ospl/wiki/Core-String-Functions)
+
+## Standard Library
 
 ## Topics about the language
 * [Bang! Passing arguments by value or by reference](https://github.com/blazingkin/blz-ospl/wiki/Bang!-Passing-by-Value-or-by-Reference)
