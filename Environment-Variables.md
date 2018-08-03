@@ -12,6 +12,10 @@ For example, to get the current time you might do the following:
 
 ## List of environment variables
 
+### Program Arguments
+
+`{arguments}` - Arguments passed to the blz program (Array of strings)
+
 ### Time
 
 `system.time.currenttimemillis` - The number of milliseconds since the Unix epoch (Integer)
