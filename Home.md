@@ -15,7 +15,7 @@ References
 ## Standard Library
 
 * [JSON](https://github.com/blazingkin/blz-ospl/wiki/JSON-Package)
-* [Math](https://github.com/blazingkin/blz-ospl/wiki/Core-Math-Functions)
+* [Math](https://github.com/blazingkin/blz-ospl/wiki/Math-Package)
 
 ## Topics about the language
 * [Bang! Passing arguments by value or by reference](https://github.com/blazingkin/blz-ospl/wiki/Bang!-Passing-by-Value-or-by-Reference)
