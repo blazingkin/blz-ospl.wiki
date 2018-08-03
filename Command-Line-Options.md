@@ -1,21 +1,26 @@
 This page is for blz v2.6
 
-```
-Execute a blz file (typically .blz extension)
-blz PATH [-m MAIN]
 
-Run in immediate mode
-blz -i[mmediate]
+## Execute a blz file (typically .blz extension)
 
-Manage Packages
-blz -p[ackage] [help | list]
+`blz PATH [-m MAIN]`
 
-Run Test Files
-blz -t[est] FILES...
+## Run in [immediate mode](https://github.com/blazingkin/blz-ospl/wiki/Interactive-Mode)
 
-Print version number
-blz -v[ersion]
+`blz -i[mmediate]`
 
-See this help message
-blz -h[elp]
-```
+## Manage Packages
+
+`blz -p[ackage] [help | list]`
+
+## Run Test Files
+
+`blz -t[est] FILES...`
+
+## Print version number
+
+`blz -v[ersion]`
+
+## See this help message
+
+`blz -h[elp]`
