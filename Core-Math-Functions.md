@@ -27,6 +27,42 @@ print(ceil(-4))
 Output:
 ```
 21.000
-21
--3
+20
+-4
 ```
+
+### Sine
+`sin(x, series_terms=10)` - Uses the taylor series to estimate the sine of x
+
+`sine(x, series_terms=10` - Alias for sin
+
+REPL Example:
+```
+> sin({pi})
+-5.2766142900984368597313941528129E-10
+> sin({pi}/2)
+0.99999999999999974410647080493330636301677176084
+```
+
+### Cosine
+`cos(x, series_terms=10)` - Uses the taylor series to estimate the cosine of x
+
+`cosine(x, series_terms=10` - Alias for cos
+
+REPL Example:
+```
+> cos({pi})
+-1.00000257598757145040413463536951038353
+> cos({pi}/2)
+-5.2766142900984368597313941528129E-10
+```
+
+### Tangent
+`tan(x, series_terms=10)` - Uses the taylor series to estimate the tangent of x
+
+`tangent(x, series_terms=10)` - Alias for tan
+
+### Cotangent
+`cot(x, series_terms=10)` - Uses the taylor series to estimate the cotangent of x
+
+`cotangent(x, series_terms=10)` - Alias for cot
