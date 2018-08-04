@@ -23,7 +23,7 @@ Output:
 
 `LinkedList::add(element)` - Adds an item to the end of a linked list
 
-`LinkedList::add_at_beginning(element)` - Adds an item to the beginning of a linked list
+`LinkedList::add_at_beginning(element)` - Returns a new list with an item added at the beginning (DOES NOT MUTATE!!)
 
 `LinkedList::value` - The value of the first element in the linked list
 
@@ -32,8 +32,8 @@ Output:
 Example
 ```
 list = LinkedList(1)
-list = list.add(2)
-list = list.add(3)
+list.add(2)
+list.add(3)
 list = list.add_at_beginning("hi")
 while list != {blz.nil}
     print(list.value)
