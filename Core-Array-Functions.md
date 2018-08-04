@@ -20,6 +20,7 @@ Updated as of blz v2.6
 |[sample](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sample-from-array)| ||
 |[show](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#show)| ||
 |[shuffle](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#shuffle-array-contents)||
+|[size](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#size)||
 |[slice](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#slice)|start_index, end_index|
 |[sort](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#sort-by-ascending-order)||
 |[to_json](https://github.com/blazingkin/blz-ospl/wiki/Core-Array-Functions#to-json)| ||
@@ -291,6 +292,21 @@ Output:
 my_arr: [9, 3, 2, 1, 0, 6, 5, 7, 4, 8]
 new_arr: [1, 2, 9, 6, 8, 3, 7, 4, 0, 5]
 ```
+
+### Size
+`size()` - Returns the size of the array.
+
+Example:
+```
+my_arr = [0, 1, 2, 3]
+len = my_arr.size()
+print("my_arr length: " + len)
+```
+Output:
+```
+my_arr length: 4
+```
+
 
 ### Slice
 `slice(start, end)` - Returns a slice of the array indexed from `start` to, but not including, `end`.
