@@ -214,11 +214,11 @@ Example:
 ```
 my_arr = [0, 1, 2, 3, 4, 5, 6]
 print("before remove: " + arr)
-my_arr = my_arr.remove(3)
+my_arr.remove!(3)
 print("after removing index 3: " + my_arr)
-my_arr = my_arr.remove(5)
+my_arr.remove!(5)
 print("after removing index 5: " + my_arr)
-my_arr = my_arr.remove(0)
+my_arr.remove!(0)
 print("after removing index 0: " + my_arr)
 arr2 = arr.remove(1)
 print("arr2 makes a copy of my_arr and removes index 1: " + arr2)
