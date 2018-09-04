@@ -6,12 +6,12 @@ Resources
 
 |Function|Arguments|
 |--------|---------|
-|close||
-|has_next?||
-|next||
-|read_all||
-|read_lines||
-|write|message|
+|[close](https://github.com/blazingkin/blz-ospl/wiki/Resources#close)||
+|[has_next?](https://github.com/blazingkin/blz-ospl/wiki/Resources#has-next)||
+|[next](https://github.com/blazingkin/blz-ospl/wiki/Resources#next)||
+|[read_all](https://github.com/blazingkin/blz-ospl/wiki/Resources#read-all)||
+|[read_lines](https://github.com/blazingkin/blz-ospl/wiki/Resources#read-lines)||
+|[write](https://github.com/blazingkin/blz-ospl/wiki/Resources#write)|message|
 
 ### Close
 `close()` - Closes a resource
