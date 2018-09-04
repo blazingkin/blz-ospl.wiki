@@ -11,6 +11,7 @@ References
 * [Booleans](https://github.com/blazingkin/blz-ospl/wiki/Core-Boolean-Functions)
 * [Numbers](https://github.com/blazingkin/blz-ospl/wiki/Core-Numeric-Functions)
 * [String](https://github.com/blazingkin/blz-ospl/wiki/Core-String-Functions)
+* [Resources](https://github.com/blazingkin/blz-ospl/wiki/Resources) (files, network requests)
 
 ## Standard Library
 
