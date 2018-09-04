@@ -31,13 +31,13 @@ Use the installation script available [here](http://blazingk.in/install_blz.sh).
 
 3.) Add the blz-ospl 'bin' folder to your path
 
-`echo 'export PATH=$PATH:INSTALLDIRECTORY/bin' >> ~/.bashrc`
+`echo 'export PATH=$PATH:INSTALLDIRECTORY/bin' >> ~/.bash_profile`
 
 Where INSTALLDIRECTORY is the directory where you saved blz-ospl
 
 4.) Reload your bash profile
 
-`. ~/.bashrc`
+`. ~/.bash_profile`
 
 5.) From the terminal, run
 
