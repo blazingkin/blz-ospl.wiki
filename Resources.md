@@ -1,5 +1,7 @@
 Updated as of v2.6
 
+These are methods that you can perform on already open resources. This could be an open file, an open tcp connection, etc.
+
 Resources
 ======
 `blz-ospl\Packages\Core\ResourceUtil.blz`
