@@ -42,3 +42,21 @@ Where INSTALLDIRECTORY is the directory where you saved blz-ospl
 5.) From the terminal, run
 
 `blz -i`
+
+## Docker
+
+The blz language is available as a docker image in the [blzlang/blz dockerhub repository](https://hub.docker.com/r/blzlang/blz/)
+
+If you have docker already installed on your system, it is easy to try out!
+
+#### To run interactive mode
+
+1.) `docker run -it blzlang/blz -i`
+
+#### To create a docker image
+
+1.) Create a dockerfile `FROM blzlang/blz`
+
+2.) Setup dockerfile as normal
+
+3.) Use `RUN blz "YourFile.blz"` or `CMD blz "YourFile.blz"`
