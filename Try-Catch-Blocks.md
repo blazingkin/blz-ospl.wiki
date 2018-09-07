@@ -28,7 +28,7 @@ end
 
 Any kind of object can be thrown as an error, so make sure to check the documentation of the library used to see what kind of object you should handle.
 
-To create an exception, you can use the `throw` keyword.
+To create an error, you can use the `throw` keyword.
 
 For example
 
