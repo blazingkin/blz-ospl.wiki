@@ -25,5 +25,6 @@ References
 * [Constructors](https://github.com/blazingkin/blz-ospl/wiki/Constructors)
 * [Environment Variables](https://github.com/blazingkin/blz-ospl/wiki/Environment-Variables)
 * [Interactive Mode](https://github.com/blazingkin/blz-ospl/wiki/Interactive-Mode)
-* [Testing in blz](https://github.com/blazingkin/blz-ospl/wiki/Testing-in-blz)
 * [Shebangs](https://github.com/blazingkin/blz-ospl/wiki/Shebang)
+* [Testing in blz](https://github.com/blazingkin/blz-ospl/wiki/Testing-in-blz)
+* [Try Catch Blocks](https://github.com/blazingkin/blz-ospl/wiki/Try-Catch-Blocks)
