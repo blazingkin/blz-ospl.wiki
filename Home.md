@@ -17,6 +17,7 @@ References
 
 * [JSON](https://github.com/blazingkin/blz-ospl/wiki/JSON-Package)
 * [Math](https://github.com/blazingkin/blz-ospl/wiki/Math-Package)
+* [CSV](https://github.com/blazingkin/blz-ospl/wiki/CSV-Package)
 
 ## Topics about the language
 * [Bang! Passing arguments by value or by reference](https://github.com/blazingkin/blz-ospl/wiki/Bang!-Passing-by-Value-or-by-Reference)
