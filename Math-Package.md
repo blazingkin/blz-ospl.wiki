@@ -36,7 +36,7 @@ Output:
 ### Sine
 `sin(x, series_terms=10)` - Uses the taylor series to estimate the sine of x
 
-`sine(x, series_terms=10` - Alias for sin
+`sine(x, series_terms=10)` - Alias for sin
 
 REPL Example:
 ```
@@ -49,7 +49,7 @@ REPL Example:
 ### Cosine
 `cos(x, series_terms=10)` - Uses the taylor series to estimate the cosine of x
 
-`cosine(x, series_terms=10` - Alias for cos
+`cosine(x, series_terms=10)` - Alias for cos
 
 REPL Example:
 ```
