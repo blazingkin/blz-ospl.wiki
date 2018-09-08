@@ -59,4 +59,4 @@ If you have docker already installed on your system, it is easy to try out!
 
 2.) Setup dockerfile as normal
 
-3.) Use `RUN blz "YourFile.blz"` or `CMD blz "YourFile.blz"`
+3.) Use `RUN blz YourFile.blz` or `CMD blz YourFile.blz`
